@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collins Tuwei — IT Graduate Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Satoshi:wght@300;400;500;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav id="mainNav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">Tuwei<span>.</span>dev</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#downloads">Downloads</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me →</a>
+    <button class="hamburger" id="hbg" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="#about" onclick="closeMob()">About</a>
+  <a href="#projects" onclick="closeMob()">Projects</a>
+  <a href="#downloads" onclick="closeMob()">Downloads</a>
+  <a href="#contact" onclick="closeMob()">Contact</a>
+  <a href="#contact" class="m-cta" onclick="closeMob()">Hire Me →</a>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-subtitle-row reveal">
+          <span class="tag on"><span class="dot"></span>Open to opportunities</span>
+          <span class="tag">📍 Nairobi, Kenya</span>
+        </div>
+        <h1 class="hero-title reveal" style="transition-delay:.07s">
+          Building <em>robust</em><br>digital systems<br>that scale.
+        </h1>
+        <p class="hero-desc reveal" style="transition-delay:.14s">IT Graduate specialising in full-stack development, network infrastructure, and scalable systems. I turn complex problems into clean, maintainable solutions.</p>
+        <div class="hero-btns reveal" style="transition-delay:.21s">
+          <a href="#projects" class="btn btn-dark">View Projects →</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-panel reveal" style="transition-delay:.28s">
+        <div class="hp-label">Quick Stats</div>
+        <div class="hp-stats">
+          <div class="hp-stat"><div><div class="hp-val">12+</div><div class="hp-key">Projects Done</div></div><div class="hp-icon">⬡</div></div>
+          <div class="hp-stat"><div><div class="hp-val">3+</div><div class="hp-key">Years Experience</div></div><div class="hp-icon">◈</div></div>
+          <div class="hp-stat"><div><div class="hp-val">8+</div><div class="hp-key">Tech Stacks</div></div><div class="hp-icon">⬢</div></div>
+          <div class="hp-stat"><div><div class="hp-val">100%</div><div class="hp-key">Delivery Rate</div></div><div class="hp-icon">✦</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><div class="scroll-line"></div>Scroll</div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="eyebrow reveal">About</div>
+    <div class="about-grid">
+      <div>
+        <h2 class="stitle reveal">Engineering invisible, reliable systems.</h2>
+        <div class="about-text reveal" style="transition-delay:.08s">
+          <p>I'm an <strong>IT graduate</strong> from the University of Nairobi, specialising in Software Engineering and Network Systems. I bring a blend of development skills and infrastructure knowledge to every project.</p>
+          <p>My philosophy: good software should be <strong>invisible</strong> — it works so smoothly users never think about it. Every line of code I write is guided by performance, security, and maintainability.</p>
+          <p>Beyond the keyboard, I run a weekly tech study group and contribute to open-source tooling for African developers.</p>
+        </div>
+      </div>
+      <div class="reveal" style="transition-delay:.12s">
+        <div class="eyebrow" style="margin-bottom:20px;">Proficiency</div>
+        <div class="skills-col" id="skillsCol"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROJECTS ═══ -->
+<section class="projects" id="projects">
+  <div class="container">
+    <div class="eyebrow reveal">Work</div>
+    <h2 class="stitle reveal" style="transition-delay:.06s">Featured Projects</h2>
+    <div class="proj-grid" id="projGrid"></div>
+  </div>
+</section>
+
+<!-- ═══ DOWNLOADS ═══ -->
+<section class="downloads" id="downloads">
+  <div class="container">
+    <div class="eyebrow reveal">Resources</div>
+    <h2 class="stitle reveal" style="transition-delay:.06s">Downloads</h2>
+    <p class="reveal" style="color:var(--muted);font-size:.9rem;margin-bottom:36px;max-width:540px;transition-delay:.1s;">Files shared by Collins — CV, certificates, project reports and more.</p>
+    <div class="dl-grid reveal" id="dlGrid" style="transition-delay:.14s"></div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="eyebrow reveal">Contact</div>
+    <div class="contact-grid">
+      <div class="c-info">
+        <h2 class="stitle reveal">Have a project or opportunity?</h2>
+        <p class="reveal" style="transition-delay:.06s">Looking to hire, collaborate, or just want to talk tech? Fill in the form — you can also attach a brief or document. I respond within 24 hours.</p>
+        <div class="reveal" style="transition-delay:.1s">
+          <a href="mailto:alex.kariuki@email.com" class="c-detail"><div class="c-icon">✉</div>collinstuweii@gmail.com</a>
+          <a href="tel:+254712345678" class="c-detail"><div class="c-icon">☏</div>+254 725 928 040</a>
+          <a href="https://github.com" target="_blank" class="c-detail"><div class="c-icon" style="font-family:monospace;font-weight:700;font-size:.75rem;">GH</div>github.com/collinstuweii</a>
+          <a href="https://linkedin.com" target="_blank" class="c-detail"><div class="c-icon" style="font-family:serif;font-weight:900;font-size:.8rem;">in</div>linkedin.com/in/collinstuwei</a>
+        </div>
+      </div>
+      <div class="form-box reveal" style="transition-delay:.1s">
+        <h3>Send an Inquiry</h3>
+        <div class="form-ok" id="formOk">✓ Message sent! I'll get back to you within 24 hours.</div>
+        <form id="cForm" onsubmit="submitForm(event)">
+          <div class="frow">
+            <div class="fg"><label class="flabel">Full Name *</label><input type="text" class="finput" id="fName" placeholder="Jane Doe" required></div>
+            <div class="fg"><label class="flabel">Email *</label><input type="email" class="finput" id="fEmail" placeholder="jane@co.com" required></div>
+          </div>
+          <div class="fg"><label class="flabel">Phone (optional)</label><input type="tel" class="finput" id="fPhone" placeholder="+254 7xx xxx xxx"></div>
+          <div class="fg">
+            <label class="flabel">Subject *</label>
+            <select class="fselect" id="fSub" required>
+              <option value="">— Select a subject —</option>
+              <option>Job Opportunity</option>
+              <option>Freelance Project</option>
+              <option>Collaboration</option>
+              <option>General Inquiry</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="fg"><label class="flabel">Message *</label><textarea class="ftextarea" id="fMsg" placeholder="Describe your project or opportunity..." required></textarea></div>
+          <div class="fg">
+            <label class="flabel">Attach a File <span style="font-weight:300;text-transform:none;letter-spacing:0;">(optional · max 5 MB)</span></label>
+            <div class="drop-zone" id="dropZone">
+              <input type="file" id="fFile" accept=".pdf,.doc,.docx,.txt,.png,.jpg,.jpeg,.zip,.pptx,.xlsx" onchange="onFileChange(this)">
+              <div class="dz-ico">📎</div>
+              <div class="dz-main">Click or drag a file here</div>
+              <div class="dz-sub">PDF, DOC, PNG, ZIP and more — up to 5 MB</div>
+            </div>
+            <div class="file-chip" id="fileChip">
+              <span style="font-size:1rem">📄</span>
+              <span class="fc-name" id="fcName"></span>
+              <span class="fc-sz" id="fcSz"></span>
+              <button type="button" class="fc-rm" onclick="clearFile()">✕</button>
+            </div>
+          </div>
+          <button type="submit" class="sub-btn" id="subBtn">Send Message <span>→</span></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-logo">Collins<span>.</span>dev</div>
+      <nav class="footer-nav">
+        <a href="#about">About</a><a href="#projects">Projects</a>
+        <a href="#downloads">Downloads</a><a href="#contact">Contact</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:14px;">
+        <span>© 2025 Collins Tuwei</span>
+        <a href="admin.html" class="admin-link"><em>admin</em> </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ PROJECT MODAL ═══ -->
+<div class="modal-bg" id="projModal" onclick="if(event.target===this)closeMod()">
+  <div class="modal">
+    <button class="modal-x" onclick="closeMod()">✕</button>
+    <div class="m-cat" id="mCat"></div>
+    <div class="m-title" id="mTitle"></div>
+    <div class="m-desc" id="mDesc"></div>
+    <div class="m-tech" id="mTech"></div>
+    <div class="m-links" id="mLinks"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+</body>
+</html>
